@@ -1,0 +1,28 @@
+.profile-shell{min-height:100dvh;background:#f5f7fb;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+.topbar{height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 24px;background:#fff;border-bottom:1px solid rgba(16,24,40,0.04)}
+.brand{font-weight:700;color:#0b57ff}
+.container{max-width:1100px;margin:24px auto;display:flex;gap:24px;padding:0 16px}
+.sidebar{width:220px}
+.user{display:flex;align-items:center;gap:12px;padding:12px}
+.avatar{width:44px;height:44px;border-radius:50%;background:#eef2ff;display:flex;align-items:center;justify-content:center}
+.info .name{font-weight:700}
+.role{color:#6b7280;font-size:0.9rem}
+.nav{display:flex;flex-direction:column;padding:12px}
+.nav a{padding:10px;border-radius:8px;color:#344154;text-decoration:none}
+.nav a.active{background:#1565ff;color:#fff}
+.content{flex:1}
+.header-card{position:relative}
+.header-card .cover{height:96px;background:linear-gradient(90deg,#1565ff 0%,#6a5cff 100%);border-radius:8px}
+.profile-card{display:flex;align-items:center;gap:16px;padding:16px;background:#fff;border-radius:8px;margin-top:-36px;box-shadow:0 8px 24px rgba(15,23,42,0.06)}
+.avatar-lg{width:72px;height:72px;border-radius:12px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-size:28px}
+.meta h2{margin:0}
+.sub{color:#6b7280}
+.edit{margin-left:12px;padding:8px 12px;border-radius:8px;border:1px solid #e6e9ef;background:#fff}
+.card{background:#fff;padding:16px;border-radius:8px;margin-top:16px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+.projects .project-list{display:flex;gap:12px}
+.project{flex:1;border-radius:8px;padding:12px;background:#f8fafc}
+.project-thumb{height:72px;border-radius:8px;background:linear-gradient(90deg,#9be7ff,#a3f7d0)}
+.thumb1{background:linear-gradient(90deg,#9be7ff,#a3f7d0)}
+.thumb2{background:linear-gradient(90deg,#9bb2ff,#67e6c8)}
+.project-meta .title{font-weight:700}
+.project-meta .subtitle{color:#6b7280;font-size:0.85rem;margin-top:6px}

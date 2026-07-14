@@ -1,0 +1,21 @@
+<div class="login-page">
+  <div class="login-card">
+    <div class="brand">ONTOLOGY</div>
+    <h2>Login</h2>
+    <p class="muted">Enter your credentials to access your account</p>
+
+    <form (submit)="onSubmit($event)">
+      <label>Username</label>
+      <div class="input">
+        <input type="text" [(ngModel)]="username" name="username" placeholder="Enter your username" />
+      </div>
+
+      <label>Password</label>
+      <div class="input">
+        <input type="password" [(ngModel)]="password" name="password" placeholder="Enter your password" />
+      </div>
+
+      <button class="btn" type="submit">Login</button>
+    </form>
+  </div>
+</div>

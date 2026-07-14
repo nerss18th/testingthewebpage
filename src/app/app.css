@@ -1,0 +1,6 @@
+:root{--bg:#f5f7fb}
+html,body{height:100%;margin:0}
+body{background:var(--bg);font-family:Inter,system-ui,Segoe UI,Roboto,Arial;color:#111}
+
+/* small helper to keep router pages full height */
+router-outlet, main{display:block}
